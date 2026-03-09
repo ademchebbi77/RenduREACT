@@ -1,0 +1,49 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Appartement Lac Berges",
+      "address": "12 Rue du Lac Léman, Les Berges du Lac, Tunis",
+      "price": 180,
+      "views": 214,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500"
+    },
+    {
+      "id": 2,
+      "name": "Appartement Médina Vue",
+      "address": "8 Rue Sidi Ben Arous, Médina, Tunis",
+      "price": 95,
+      "views": 137,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=500"
+    },
+    {
+      "id": 3,
+      "name": "Appartement Bord de Mer",
+      "address": "47 Avenue Habib Bourguiba, Hammamet",
+      "price": 220,
+      "views": 389,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=500"
+    },
+    {
+      "id": 4,
+      "name": "Appartement Centre Sfax",
+      "address": "23 Avenue Farhat Hached, Sfax",
+      "price": 75,
+      "views": 98,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=500"
+    },
+    {
+      "id": 5,
+      "name": "Appartement Vue Marina",
+      "address": "15 Port El Kantaoui, Sousse",
+      "price": 310,
+      "views": 512,
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500"
+    }
+  ]
+}
